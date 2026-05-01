@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Abdeljalil Boufara — Designer & Illustrator</title>
+<meta name="description" content="Designer, illustrator and storyboard artist. 8 years from traditional painting to digital illustration. Available for collaborations.">
+<meta name="author" content="Abdeljalil Boufara">
+
+<meta property="og:title" content="Abdeljalil Boufara — Designer & Illustrator">
+<meta property="og:description" content="Illustration · Character design · Storyboard · Visual identity">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0a0a0b;
+  --bg-elev: #131316;
+  --bg-card: #18181c;
+  --bg-card-hover: #1e1e23;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #ffffff;
+  --text-mute: #a1a1aa;
+  --text-dim: #71717a;
+  --accent: #d4ff3a;
+  --accent-glow: rgba(212, 255, 58, 0.4);
+  --accent-soft: rgba(212, 255, 58, 0.1);
+  --display: 'Space Grotesk', -apple-system, sans-serif;
+  --serif: 'Instrument Serif', Georgia, serif;
+  --mono: 'JetBrains Mono', monospace;
+  --pad-x: clamp(20px, 4vw, 64px);
+  --pad-y: clamp(60px, 8vh, 120px);
+  --max-w: 1440px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--display);font-size:16px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-width:320px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;background:none;border:none;cursor:pointer;color:inherit}
+::selection{background:var(--accent);color:var(--bg)}
+
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;opacity:0.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.serif{font-family:var(--serif);font-style:italic;font-weight:400}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--pad-x);display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,11,0.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav-mark{font-family:var(--display);font-size:18px;font-weight:600;letter-spacing:-0.02em;display:flex;align-items:center;gap:10px}
+.nav-mark::before{content:'';width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 12px var(--accent-glow);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.6;transform:scale(0.85)}}
+
+.nav-menu{display:flex;gap:24px;list-style:none;align-items:center}
+.nav-menu a{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0.02em;color:var(--text-mute);transition:color 0.2s;display:flex;align-items:center;gap:6px}
+.nav-menu a:hover{color:var(--accent)}
+.nav-menu .num{color:var(--text-dim);font-size:10px}
+.nav-menu a:hover .num{color:var(--accent)}
+.nav-cta{font-family:var(--display);font-size:14px;font-weight:600;letter-spacing:-0.01em;padding:10px 20px;background:var(--accent);color:var(--bg);border-radius:100px;transition:all 0.25s}
+.nav-cta:hover{background:var(--text);color:var(--bg);transform:translateY(-2px)}
+.nav-burger{display:none;flex-direction:column;gap:5px;padding:8px;cursor:pointer}
+.nav-burger span{width:22px;height:2px;background:var(--text);transition:0.3s;border-radius:2px}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger.open span:nth-child(2){opacity:0}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:1080px){
+  .nav-burger{display:flex}
+  .nav-menu{position:fixed;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg-elev);border-bottom:1px solid var(--border);padding:24px var(--pad-x);gap:20px;transform:translateY(-110%);opacity:0;pointer-events:none;transition:all 0.4s ease;max-height:calc(100vh - 64px);overflow-y:auto}
+  .nav-menu.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav-menu a{font-size:14px}
+  .nav-cta{text-align:center;padding:14px}
+}
+
+.hero{min-height:100vh;padding:120px var(--pad-x) 60px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,var(--accent-soft) 0%,transparent 70%);pointer-events:none;z-index:0}
+
+/* Hero background illustration — right side, low opacity, character art */
+.hero-bg-art{position:absolute;top:0;right:0;bottom:0;width:55%;pointer-events:none;z-index:0;overflow:hidden}
+.hero-bg-art::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg, var(--bg) 0%, rgba(10,10,11,0.7) 30%, rgba(10,10,11,0.4) 60%, rgba(10,10,11,0.85) 100%);z-index:2}
+.hero-bg-art img{position:absolute;right:-5%;top:50%;transform:translateY(-50%);width:90%;height:auto;max-height:120%;object-fit:cover;opacity:0.35;filter:saturate(0.7) contrast(1.1);mix-blend-mode:luminosity}
+
+/* Decorative grid lines f background */
+.hero-grid-lines{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0.04;background-image:linear-gradient(var(--text) 1px, transparent 1px),linear-gradient(90deg, var(--text) 1px, transparent 1px);background-size:80px 80px}
+
+@media (max-width:900px){
+  .hero-bg-art{width:80%;opacity:0.6}
+  .hero-bg-art img{opacity:0.25}
+}
+
+.hero-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:12px;color:var(--text-mute);position:relative;z-index:3;flex-wrap:wrap;gap:12px}
+.hero-top .available{display:flex;align-items:center;gap:8px;color:var(--accent)}
+.hero-top .available::before{content:'';width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 10px var(--accent-glow);animation:pulse 2s infinite}
+
+.hero-main{position:relative;z-index:3;margin:clamp(40px,8vh,80px) 0}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:0.05em;margin-bottom:32px;display:flex;align-items:center;gap:12px;opacity:0;animation:fadeUp 0.8s 0.2s ease forwards}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--accent)}
+
+.hero-title{font-family:var(--display);font-weight:500;font-size:clamp(56px,11vw,180px);line-height:0.92;letter-spacing:-0.04em;color:var(--text)}
+.hero-title .ln{display:block;overflow:hidden}
+.hero-title .word{display:inline-block;transform:translateY(110%);animation:wordReveal 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards}
+.hero-title .ln:nth-child(2) .word{animation-delay:0.18s}
+.hero-title .ln:nth-child(3) .word{animation-delay:0.36s}
+.hero-title .accent{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+@keyframes wordReveal{to{transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+.hero-bottom{display:grid;grid-template-columns:1fr auto auto;gap:32px;align-items:end;position:relative;z-index:3;padding-top:32px;border-top:1px solid var(--border)}
+.hero-tagline{font-family:var(--display);font-size:clamp(16px,1.4vw,19px);font-weight:400;line-height:1.5;color:var(--text-mute);max-width:480px;opacity:0;animation:fadeUp 0.8s 0.7s ease forwards}
+.hero-tagline span{color:var(--text);font-weight:500}
+.hero-stats{display:flex;gap:32px;font-family:var(--mono);font-size:11px;opacity:0;animation:fadeUp 0.8s 0.9s ease forwards}
+.hero-stat .num{display:block;font-family:var(--display);font-size:32px;font-weight:600;color:var(--accent);line-height:1}
+.hero-stat .lbl{color:var(--text-dim);margin-top:4px;letter-spacing:0.05em;text-transform:uppercase}
+.hero-cta{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;background:var(--accent);color:var(--bg);font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:-0.01em;border-radius:100px;transition:all 0.3s;opacity:0;animation:fadeUp 0.8s 1.1s ease forwards;white-space:nowrap}
+.hero-cta:hover{background:var(--text);color:var(--bg);transform:translateY(-3px);box-shadow:0 12px 30px var(--accent-glow)}
+.hero-cta .arrow{transition:transform 0.3s;display:inline-block}
+.hero-cta:hover .arrow{transform:translateX(4px)}
+@media (max-width:900px){.hero-bottom{grid-template-columns:1fr;gap:24px}.hero-stats{order:2}}
+
+.section{padding:var(--pad-y) var(--pad-x);max-width:var(--max-w);margin:0 auto;position:relative}
+.section-label{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:0.08em;margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.section-label::before{content:'';width:24px;height:1px;background:var(--accent)}
+.section-heading{font-family:var(--display);font-weight:500;font-size:clamp(40px,6.5vw,88px);line-height:0.95;letter-spacing:-0.035em;color:var(--text);margin-bottom:24px;max-width:18ch}
+.section-heading .accent{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.section-sub{font-size:clamp(16px,1.4vw,19px);color:var(--text-mute);max-width:56ch;line-height:1.6}
+
+.about{border-top:1px solid var(--border)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,80px);align-items:center}
+.about-text .lede{font-family:var(--display);font-weight:400;font-size:clamp(24px,3vw,36px);line-height:1.25;letter-spacing:-0.02em;color:var(--text);margin-bottom:32px}
+.about-text .lede span.accent{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.about-text p{color:var(--text-mute);font-size:16px;line-height:1.75;max-width:50ch}
+.about-text p+p{margin-top:16px}
+.about-portrait{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:var(--bg-card)}
+.about-portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(50%) contrast(1.05);transition:filter 0.6s}
+.about-portrait:hover img{filter:grayscale(0%)}
+.about-portrait .badge{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:11px;font-weight:500;background:var(--accent);color:var(--bg);padding:6px 12px;border-radius:100px;letter-spacing:0.02em}
+@media (max-width:800px){.about-grid{grid-template-columns:1fr}.about-portrait{max-width:320px}}
+
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.service{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:28px;transition:all 0.3s;position:relative;overflow:hidden}
+.service:hover{background:var(--bg-card-hover);border-color:var(--accent);transform:translateY(-4px)}
+.service .icon{font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:16px;letter-spacing:0.05em}
+.service .name{font-family:var(--display);font-size:22px;font-weight:500;letter-spacing:-0.02em;margin-bottom:8px}
+.service .name em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.service .desc{font-size:13px;color:var(--text-mute);line-height:1.55}
+@media (max-width:1000px){.services{grid-template-columns:1fr 1fr}}
+@media (max-width:500px){.services{grid-template-columns:1fr}}
+
+.tools{margin-top:32px;padding:24px 0;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+.tools-label{font-family:var(--mono);font-size:11px;color:var(--text-dim);letter-spacing:0.08em;text-transform:uppercase}
+.tool-pill{font-family:var(--mono);font-size:12px;padding:6px 14px;background:var(--bg-card);border:1px solid var(--border);border-radius:100px;color:var(--text);transition:all 0.2s}
+.tool-pill:hover{border-color:var(--accent);color:var(--accent)}
+
+.process-block{margin-top:48px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;position:relative}
+.process-card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all 0.3s}
+.process-card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.process-img{aspect-ratio:1;background:var(--bg-elev);overflow:hidden;position:relative;border-bottom:1px solid var(--border)}
+.process-img img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;transition:transform 0.6s}
+.process-card:hover .process-img img{transform:scale(1.04)}
+.process-meta{padding:24px}
+.process-num{font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:8px;letter-spacing:0.05em}
+.process-name{font-family:var(--display);font-size:24px;font-weight:500;letter-spacing:-0.02em;margin-bottom:8px}
+.process-name em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.process-desc{font-size:13px;color:var(--text-mute);line-height:1.55}
+@media (max-width:900px){.process-block{grid-template-columns:1fr}}
+
+/* Sketch to final pair */
+.sketch-final{margin-top:48px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:24px;transition:all 0.3s}
+.sketch-final:hover{border-color:var(--accent)}
+.sketch-final-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sketch-final-col{position:relative}
+.sketch-final-col img{width:100%;height:auto;border-radius:8px;cursor:zoom-in;display:block}
+.sketch-final-col .stage{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:10px;background:var(--bg);color:var(--accent);padding:5px 10px;border-radius:100px;border:1px solid var(--border);letter-spacing:0.05em;z-index:2}
+.sketch-final .meta{margin-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.sketch-final .meta .num{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.05em;display:block;margin-bottom:4px}
+.sketch-final .meta .title{font-family:var(--display);font-size:20px;font-weight:500;letter-spacing:-0.02em}
+.sketch-final .meta .title em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.sketch-final .meta .info{font-family:var(--mono);font-size:11px;color:var(--text-mute)}
+@media (max-width:700px){.sketch-final-grid{grid-template-columns:1fr}}
+
+.pair-block{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:48px}
+.pair-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.3s}
+.pair-card:hover{border-color:var(--accent)}
+.pair-img{aspect-ratio:1;overflow:hidden}
+.pair-img img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform 0.6s}
+.pair-card:hover .pair-img img{transform:scale(1.04)}
+.pair-foot{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border)}
+.pair-foot .title{font-family:var(--display);font-size:15px;font-weight:500}
+.pair-foot .stage{font-family:var(--mono);font-size:11px;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:100px}
+@media (max-width:700px){.pair-block{grid-template-columns:1fr}}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px}
+.gallery-item{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:12px;background:var(--bg-card);border:1px solid var(--border)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1)}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-cap{position:absolute;bottom:16px;left:16px;font-family:var(--mono);font-size:11px;color:var(--bg);background:var(--accent);padding:6px 12px;border-radius:100px;opacity:0;transform:translateY(8px);transition:all 0.3s}
+.gallery-item:hover .gallery-cap{opacity:1;transform:translateY(0)}
+@media (max-width:600px){.gallery{grid-template-columns:1fr}}
+
+.character-set{margin-bottom:48px}
+.character-set h3{font-family:var(--display);font-size:clamp(22px,2.6vw,32px);font-weight:500;letter-spacing:-0.02em;margin-bottom:20px}
+.character-set h3 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.character-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.character-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.3s}
+.character-card:hover{border-color:var(--accent)}
+.character-card img{width:100%;height:auto;display:block;cursor:zoom-in}
+.character-cap{margin-top:16px;font-family:var(--mono);font-size:12px;color:var(--text-mute)}
+.character-cap strong{color:var(--accent)}
+@media (max-width:700px){.character-pair{grid-template-columns:1fr}}
+
+.storyboard-hero{margin-top:48px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:24px;transition:all 0.3s}
+.storyboard-hero:hover{border-color:var(--accent)}
+.storyboard-hero img{width:100%;height:auto;border-radius:8px;cursor:zoom-in;display:block;background:#fff}
+.storyboard-hero .meta{margin-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.storyboard-hero .meta .num{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.05em;display:block;margin-bottom:4px}
+.storyboard-hero .meta .title{font-family:var(--display);font-size:20px;font-weight:500;letter-spacing:-0.02em}
+.storyboard-hero .meta .title em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.storyboard-hero .meta .info{font-family:var(--mono);font-size:11px;color:var(--text-mute);display:flex;gap:8px;flex-wrap:wrap}
+.storyboard-hero .meta .info span{padding:4px 10px;border:1px solid var(--border);border-radius:100px}
+
+.storyboard-secondary{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.sb-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.3s}
+.sb-card:hover{border-color:var(--accent)}
+.sb-card img{width:100%;height:auto;cursor:zoom-in;background:#fff;display:block}
+.sb-card .foot{padding:14px 18px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--text-mute);display:flex;justify-content:space-between;align-items:center}
+.sb-card .foot strong{color:var(--text);font-weight:500;font-family:var(--display);font-size:13px}
+@media (max-width:700px){.storyboard-secondary{grid-template-columns:1fr}}
+
+.studies{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:48px}
+.study{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.3s}
+.study:hover{border-color:var(--accent);transform:translateY(-4px)}
+.study img{width:100%;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in;transition:transform 0.6s}
+.study:hover img{transform:scale(1.04)}
+.study-meta{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border)}
+.study-meta .name{font-family:var(--display);font-size:14px;font-weight:500}
+.study-meta .num{font-family:var(--mono);font-size:10px;color:var(--accent)}
+
+/* ========== COMMERCIAL — BIG SECTION WITH BRAND PROJECTS ========== */
+.brand-project{margin-top:64px;padding-top:48px;border-top:1px solid var(--border)}
+.brand-project:first-of-type{margin-top:48px;padding-top:0;border-top:0}
+.brand-project-header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:24px}
+.brand-project-header .left{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.brand-project-header .num{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.05em}
+.brand-project-header h3{font-family:var(--display);font-size:clamp(28px,4vw,48px);font-weight:500;letter-spacing:-0.03em;line-height:1}
+.brand-project-header h3 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.brand-project-header .meta{display:flex;gap:12px;font-family:var(--mono);font-size:11px;color:var(--text-mute);flex-wrap:wrap}
+.brand-project-header .meta span{padding:4px 12px;border:1px solid var(--border);border-radius:100px}
+.brand-project-desc{color:var(--text-mute);font-size:15px;line-height:1.65;max-width:64ch;margin-bottom:24px}
+
+.brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.brand-grid.featured{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+
+/* ==== View More / View Less expand pattern ==== */
+.brand-extra{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px;max-height:0;overflow:hidden;opacity:0;transition:max-height 0.6s cubic-bezier(0.2,0.8,0.2,1),opacity 0.4s ease,margin-top 0.4s ease}
+.brand-extra.open{max-height:5000px;opacity:1}
+.brand-extra .brand-card{opacity:0;transform:translateY(12px);transition:opacity 0.5s ease,transform 0.5s ease}
+.brand-extra.open .brand-card{opacity:1;transform:translateY(0);transition-delay:0.15s}
+.brand-toggle{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:12px 22px;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:var(--text);background:transparent;border:1px solid var(--border-strong);border-radius:100px;cursor:pointer;transition:all 0.25s}
+.brand-toggle:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.brand-toggle .count{color:var(--text-dim);font-size:10px}
+.brand-toggle:hover .count{color:var(--accent)}
+.brand-toggle .arrow{display:inline-block;transition:transform 0.3s}
+.brand-toggle.open .arrow{transform:rotate(180deg)}
+.brand-toggle .lbl-more{display:inline}
+.brand-toggle .lbl-less{display:none}
+.brand-toggle.open .lbl-more{display:none}
+.brand-toggle.open .lbl-less{display:inline}
+.brand-card{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:12px;background:var(--bg-card);border:1px solid var(--border);transition:all 0.3s}
+.brand-card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.brand-card img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform 0.6s}
+.brand-card:hover img{transform:scale(1.05)}
+.brand-card.wide{aspect-ratio:1}
+.brand-card.logos{aspect-ratio:4/3;background:#fafaf6}
+.brand-card.logos img{object-fit:contain;padding:8px}
+.brand-card.comic{aspect-ratio:1;background:#0a1628}
+.brand-card.comic img{object-fit:cover}
+
+.atelier{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:320px 280px;gap:16px;margin-top:48px}
+.atelier-tile{overflow:hidden;border-radius:12px;background:var(--bg-card);border:1px solid var(--border);position:relative}
+.atelier-tile img{width:100%;height:100%;object-fit:cover;transition:transform 0.7s}
+.atelier-tile:hover img{transform:scale(1.05)}
+.atelier-large{grid-row:1/3}
+@media (max-width:900px){.atelier{grid-template-columns:1fr 1fr;grid-template-rows:240px 240px 240px}.atelier-large{grid-column:1/3;grid-row:1}}
+@media (max-width:500px){.atelier{grid-template-columns:1fr;grid-template-rows:repeat(4,220px)}.atelier-large{grid-column:1;grid-row:1}}
+
+.statement{padding:var(--pad-y) var(--pad-x);max-width:var(--max-w);margin:0 auto;border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center}
+.statement-text{font-family:var(--display);font-weight:400;font-size:clamp(36px,6vw,80px);line-height:1.1;letter-spacing:-0.03em;color:var(--text);max-width:18ch;margin:0 auto}
+.statement-text em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+
+.contact{padding:var(--pad-y) var(--pad-x);max-width:var(--max-w);margin:0 auto;position:relative}
+.contact::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:800px;height:800px;background:radial-gradient(circle,var(--accent-soft) 0%,transparent 70%);pointer-events:none;z-index:-1}
+.contact-headline{font-family:var(--display);font-weight:500;font-size:clamp(48px,9vw,140px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:24px}
+.contact-headline em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.contact-sub{font-size:clamp(18px,1.6vw,22px);color:var(--text-mute);max-width:56ch;margin-bottom:64px}
+
+.contact-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:48px}
+.action-card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:28px;transition:all 0.3s;display:flex;flex-direction:column;justify-content:space-between;min-height:200px;position:relative;overflow:hidden}
+.action-card:hover{border-color:var(--accent);background:var(--bg-card-hover);transform:translateY(-4px)}
+.action-card.primary{background:var(--accent);border-color:var(--accent)}
+.action-card.primary .label,.action-card.primary .value,.action-card.primary .arrow{color:var(--bg)}
+.action-card.primary:hover{background:var(--text)}
+.action-card .label{font-family:var(--mono);font-size:11px;color:var(--text-dim);letter-spacing:0.05em;margin-bottom:16px;text-transform:uppercase}
+.action-card .value{font-family:var(--display);font-size:clamp(18px,1.8vw,22px);font-weight:500;letter-spacing:-0.02em;line-height:1.3;margin-bottom:24px;word-break:break-word}
+.action-card .arrow{font-family:var(--mono);font-size:13px;color:var(--accent);display:flex;align-items:center;gap:8px;transition:gap 0.3s}
+.action-card:hover .arrow{gap:14px}
+@media (max-width:800px){.contact-actions{grid-template-columns:1fr}.action-card{min-height:auto;padding:24px}}
+
+.contact-info{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:32px 0;border-top:1px solid var(--border)}
+.info-block .lbl{font-family:var(--mono);font-size:11px;color:var(--text-dim);letter-spacing:0.05em;margin-bottom:8px;text-transform:uppercase}
+.info-block .val{font-family:var(--display);font-size:15px;font-weight:500;line-height:1.4}
+@media (max-width:700px){.contact-info{grid-template-columns:1fr;gap:24px}}
+
+.footer{padding:24px var(--pad-x);display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--text-dim);flex-wrap:wrap;gap:12px}
+@media (max-width:600px){.footer{flex-direction:column;align-items:flex-start}}
+
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1)}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+.lightbox{position:fixed;inset:0;background:rgba(10,10,11,0.97);display:none;align-items:center;justify-content:center;z-index:300;padding:24px;backdrop-filter:blur(8px)}
+.lightbox.open{display:flex}
+.lightbox-stage{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.lightbox img{max-width:88vw;max-height:84vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,0.5);transition:opacity 0.3s ease,transform 0.4s cubic-bezier(0.2,0.8,0.2,1)}
+.lightbox img.slide-out-left{opacity:0;transform:translateX(-40px)}
+.lightbox img.slide-out-right{opacity:0;transform:translateX(40px)}
+.lightbox-close{position:absolute;top:24px;right:24px;color:var(--text);font-family:var(--mono);font-size:12px;padding:10px 16px;background:var(--bg-card);border:1px solid var(--border);border-radius:100px;cursor:pointer;transition:all 0.2s;z-index:5}
+.lightbox-close:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+/* === Carousel arrows === */
+.lightbox-arrow{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:50%;color:var(--text);cursor:pointer;transition:all 0.25s;z-index:5;font-size:22px;line-height:1}
+.lightbox-arrow:hover{background:var(--accent);color:var(--bg);border-color:var(--accent);transform:translateY(-50%) scale(1.08)}
+.lightbox-arrow:disabled{opacity:0.25;cursor:not-allowed}
+.lightbox-arrow:disabled:hover{background:var(--bg-card);color:var(--text);border-color:var(--border-strong);transform:translateY(-50%)}
+.lightbox-prev{left:24px}
+.lightbox-next{right:24px}
+.lightbox-counter{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:0.08em;color:var(--text-mute);background:var(--bg-card);border:1px solid var(--border);padding:8px 16px;border-radius:100px;z-index:5}
+.lightbox-counter .current{color:var(--accent);font-weight:600}
+.lightbox-caption{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;color:var(--text-dim);max-width:80vw;text-align:center;z-index:5;letter-spacing:0.03em}
+.lightbox-hint{position:absolute;top:24px;left:24px;font-family:var(--mono);font-size:10px;color:var(--text-dim);letter-spacing:0.08em;z-index:5;text-transform:uppercase;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lightbox-hint kbd{display:inline-block;padding:3px 7px;background:var(--bg-card);border:1px solid var(--border);border-radius:4px;font-family:var(--mono);font-size:10px;color:var(--text-mute)}
+
+@media (max-width:700px){
+  .lightbox-arrow{width:44px;height:44px;font-size:18px}
+  .lightbox-prev{left:12px}
+  .lightbox-next{right:12px}
+  .lightbox-close{top:16px;right:16px;font-size:11px;padding:8px 12px}
+  .lightbox-hint{display:none}
+  .lightbox img{max-width:94vw;max-height:78vh}
+  .lightbox-counter{bottom:16px}
+  .lightbox-caption{bottom:52px;font-size:10px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="#top" class="nav-mark">Boufara</a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#about"><span class="num">01</span> About</a></li>
+    <li><a href="#process"><span class="num">02</span> Process</a></li>
+    <li><a href="#illustration"><span class="num">03</span> Work</a></li>
+    <li><a href="#characters"><span class="num">04</span> Characters</a></li>
+    <li><a href="#storyboard"><span class="num">05</span> Storyboard</a></li>
+    <li><a href="#commercial"><span class="num">06</span> Commercial</a></li>
+    <li><a href="#contact" class="nav-cta">Let's talk →</a></li>
+  </ul>
+  <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid-lines"></div>
+  <div class="hero-bg-art">
+    <img src="images/turnd_aroud_final_coloring_step.png" alt="">
+  </div>
+
+  <div class="hero-top">
+    <span>Portfolio · 2026</span>
+    <span class="available">Available for new projects</span>
+    <span>Morocco — Worldwide</span>
+  </div>
+
+  <div class="hero-main">
+    <div class="hero-eyebrow">Designer · Illustrator · Storyboard</div>
+    <h1 class="hero-title">
+      <span class="ln"><span class="word">Designing</span></span>
+      <span class="ln"><span class="word">images</span> <span class="word">that</span></span>
+      <span class="ln"><span class="word"><span class="accent">land.</span></span></span>
+    </h1>
+  </div>
+
+  <div class="hero-bottom">
+    <p class="hero-tagline">I'm <span>Abdeljalil Boufara</span> — designer &amp; illustrator with 8 years of practice. From hand-painted Safi pottery to digital illustration, character design, and storyboard work.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="num">8</span><span class="lbl">Years</span></div>
+      <div class="hero-stat"><span class="num">12+</span><span class="lbl">Brands</span></div>
+      <div class="hero-stat"><span class="num">3</span><span class="lbl">Languages</span></div>
+    </div>
+    <a href="#contact" class="hero-cta">Start a project <span class="arrow">→</span></a>
+  </div>
+</header>
+
+<section class="section about" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-label">01 — About</div>
+      <p class="lede fade-up">I make <span class="accent">images</span> that hold their own — from rough sketch to final pixel.</p>
+      <p class="fade-up">I'm a Moroccan designer and illustrator with 8 years of practice. My journey started with a brush — painting portraits and traditional pottery in Safi. In 2020, I moved to digital, but the fundamentals stayed: gesture, composition, light.</p>
+      <p class="fade-up">Today, I work freelance for brands across Morocco and France, build character systems for animation pipelines, draw storyboards for short films, and teach digital drawing to young students. I think with my hands first, then on the tablet.</p>
+    </div>
+    <div class="about-portrait fade-up">
+      <span class="badge">Morocco-based</span>
+      <img src="images/profile_main.jpg" alt="Abdeljalil Boufara">
+    </div>
+  </div>
+
+  <div class="services fade-up">
+    <div class="service">
+      <div class="icon">/ 01</div>
+      <h3 class="name">Illustration</h3>
+      <p class="desc">Editorial, narrative, key visuals, ad campaigns. Painted by hand, shipped on tablet.</p>
+    </div>
+    <div class="service">
+      <div class="icon">/ 02</div>
+      <h3 class="name">Character <em>design</em></h3>
+      <p class="desc">Turnarounds, acting sheets, mascots. Built for animation pipelines.</p>
+    </div>
+    <div class="service">
+      <div class="icon">/ 03</div>
+      <h3 class="name">Story<em>board</em></h3>
+      <p class="desc">Sequential thinking. Scene, shot, audio — production-ready frames.</p>
+    </div>
+    <div class="service">
+      <div class="icon">/ 04</div>
+      <h3 class="name">Visual <em>identity</em></h3>
+      <p class="desc">Logos, brand guidelines, social campaigns. Print and digital.</p>
+    </div>
+  </div>
+
+  <div class="tools">
+    <span class="tools-label">Tools</span>
+    <span class="tool-pill">Photoshop</span>
+    <span class="tool-pill">Illustrator</span>
+    <span class="tool-pill">InDesign</span>
+    <span class="tool-pill">Wacom</span>
+    <span class="tool-pill">iPad / Procreate</span>
+    <span class="tool-pill">Adobe XD</span>
+    <span class="tool-pill">EON-XR</span>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="section-label">02 — Process</div>
+  <h2 class="section-heading fade-up">Three layers,<br>one <span class="accent">finished frame</span>.</h2>
+  <p class="section-sub fade-up">Every illustration goes through the same disciplined journey. Sketch first, color second, light last. Always in that order.</p>
+
+  <div class="process-block fade-up">
+    <div class="process-card">
+      <div class="process-img"><img src="images/page_09_khayre_sketch.png" alt="Sketch step" class="zoomable"></div>
+      <div class="process-meta">
+        <div class="process-num">STEP / 01</div>
+        <h3 class="process-name">Sketch</h3>
+        <p class="process-desc">Loose line work. Gesture, anatomy, composition. Drawn fast to keep the energy of the first idea.</p>
+      </div>
+    </div>
+    <div class="process-card">
+      <div class="process-img"><img src="images/page_sketch_test.png" alt="Base color step" class="zoomable"></div>
+      <div class="process-meta">
+        <div class="process-num">STEP / 02</div>
+        <h3 class="process-name">Base <em>color</em></h3>
+        <p class="process-desc">Flat fills under the line. Palette locks here — soft skin tones, the white cat's clean coat, intimate framing.</p>
+      </div>
+    </div>
+    <div class="process-card">
+      <div class="process-img"><img src="images/page_10_khyare.png" alt="Light step" class="zoomable"></div>
+      <div class="process-meta">
+        <div class="process-num">STEP / 03</div>
+        <h3 class="process-name">Light &amp; <em>finish</em></h3>
+        <p class="process-desc">Direction, shadow, atmosphere. The image becomes cinematic — quiet afternoon, painted by hand.</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="statement">
+  <p class="statement-text fade-up">A finished image is just the last <em>sketch</em> you didn't throw away.</p>
+</section>
+
+<section class="section" id="illustration">
+  <div class="section-label">03 — Illustration</div>
+  <h2 class="section-heading fade-up">From line<br>to <span class="accent">light</span>.</h2>
+  <p class="section-sub fade-up">A few scenes from my Khayre series — shown in their two clearest stages: the pencil drawing, and the painted version where it gets its breath.</p>
+
+  <div style="margin-top:48px">
+    <div class="pair-block fade-up">
+      <div class="pair-card">
+        <div class="pair-img"><img src="images/khayre_and_mother_sketch.png" alt="Park scene sketch" class="zoomable"></div>
+        <div class="pair-foot"><span class="title">Park encounter</span><span class="stage">Sketch</span></div>
+      </div>
+      <div class="pair-card">
+        <div class="pair-img"><img src="images/khayre_and_mother_painting.png" alt="Park scene painting" class="zoomable"></div>
+        <div class="pair-foot"><span class="title">Park encounter</span><span class="stage">Painting</span></div>
+      </div>
+    </div>
+
+    <div class="pair-block fade-up">
+      <div class="pair-card">
+        <div class="pair-img"><img src="images/khayre_sketch.png" alt="Mountain scene sketch" class="zoomable"></div>
+        <div class="pair-foot"><span class="title">Mountain meeting</span><span class="stage">Sketch</span></div>
+      </div>
+      <div class="pair-card">
+        <div class="pair-img"><img src="images/khayre_sketch_painting.png" alt="Mountain scene painting" class="zoomable"></div>
+        <div class="pair-foot"><span class="title">Mountain meeting</span><span class="stage">Painting</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:clamp(22px,2.6vw,32px);font-weight:500;letter-spacing:-0.02em;margin-top:64px;margin-bottom:8px">More <em style="font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)">scenes</em> from the series</h3>
+
+  <div class="gallery fade-up">
+    <div class="gallery-item"><img src="images/page_lucal_color.png" alt="Lakeside scene" class="zoomable"><span class="gallery-cap">Lakeside afternoon</span></div>
+    <div class="gallery-item"><img src="images/page_sketch_test.png" alt="Painted study" class="zoomable"><span class="gallery-cap">Painted study</span></div>
+    <div class="gallery-item"><img src="images/page_03.png" alt="Street encounter" class="zoomable"><span class="gallery-cap">Street encounter</span></div>
+    <div class="gallery-item"><img src="images/khayre_01_room.jpg" alt="Interior evening" class="zoomable"><span class="gallery-cap">Interior, evening</span></div>
+  </div>
+</section>
+
+<section class="section" id="characters">
+  <div class="section-label">04 — Characters</div>
+  <h2 class="section-heading fade-up">Built<br>for <span class="accent">motion</span>.</h2>
+  <p class="section-sub fade-up">Every character starts on paper. From rough turnaround to finalized model sheet — built for animation, branding, and whatever the brand needs next.</p>
+
+  <div style="margin-top:48px">
+    <div class="character-set fade-up">
+      <h3>Capitain <em>Share</em> — turnaround</h3>
+      <div class="character-pair">
+        <div class="character-card"><img src="images/sketchnig_turn_around.png" alt="Capitain Share turnaround sketch" class="zoomable"></div>
+        <div class="character-card"><img src="images/turnd_aroud_final_coloring_step.png" alt="Capitain Share turnaround final" class="zoomable"></div>
+      </div>
+      <p class="character-cap"><strong>01.</strong> Rough turnaround → final model sheet · front, 3/4, side, back, 3/4 back + palette + details</p>
+    </div>
+
+    <div class="character-set fade-up">
+      <h3>Capitain <em>Share</em> — acting sheet</h3>
+      <div class="character-pair">
+        <div class="character-card"><img src="images/sketching_acting___1_.png" alt="Capitain Share acting sketch" class="zoomable"></div>
+        <div class="character-card"><img src="images/sketching_acting___2_.png" alt="Capitain Share acting final" class="zoomable"></div>
+      </div>
+      <p class="character-cap"><strong>02.</strong> Pose exploration → finalized acting sheet · 12 poses + 9 expressions for animation pipeline</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="storyboard">
+  <div class="section-label">05 — Storyboard</div>
+  <h2 class="section-heading fade-up">Telling stories<br>in <span class="accent">frames</span>.</h2>
+  <p class="section-sub fade-up">Production-ready storyboards for short films, commercials, and music videos. Scene breakdowns, shot sizes, audio cues — everything a director needs to walk into set knowing exactly what they want.</p>
+
+  <div class="storyboard-hero fade-up">
+    <img src="images/storyboard_washing_dishes.jpg" alt="Storyboard — Washing Dishes, 6 scenes" class="zoomable">
+    <div class="meta">
+      <div>
+        <span class="num">FEATURED · 2025</span>
+        <span class="title">Washing <em>Dishes</em> — short film board</span>
+      </div>
+      <div class="info">
+        <span>6 scenes</span>
+        <span>FMS Practice</span>
+        <span>Darija dialogue</span>
+        <span>Shot &amp; audio cues</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="storyboard-secondary fade-up">
+    <div class="sb-card">
+      <img src="images/storyboard_fms_01.jpg" alt="Storyboard FMS — page 1" class="zoomable">
+      <div class="foot"><strong>FMS Practice — Page 1/2</strong><span>6 panels</span></div>
+    </div>
+    <div class="sb-card">
+      <img src="images/storyboard_fms_02.jpg" alt="Storyboard FMS — page 2" class="zoomable">
+      <div class="foot"><strong>FMS Practice — Page 2/2</strong><span>6 panels</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMERCIAL — BIG SECTION (PAGE 1) ============ -->
+<section class="section" id="commercial">
+  <div class="section-label">06 — Commercial · Page 01 / 02</div>
+  <h2 class="section-heading fade-up">Brand<br><span class="accent">campaigns</span>.</h2>
+  <p class="section-sub fade-up">Selected commercial work for clients across Morocco and France. Long-running campaigns with consistent visual systems, recurring characters, and full social rollouts.</p>
+
+  <!-- ===== GASTREEO ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 01</span>
+        <h3>Gastr<em>eeo</em></h3>
+      </div>
+      <div class="meta">
+        <span>Restaurant SaaS</span>
+        <span>Ad campaign · 9 visuals</span>
+        <span>Social-first</span>
+      </div>
+    </div>
+    <p class="brand-project-desc">Long-running social ad campaign for Gastreeo — a restaurant management SaaS targeting France. Each post pairs a confident headline with a clean human + 3D-rendered icon, all on a signature dark-orange gradient. Built for feed velocity: fast read, strong product hook, repeatable layout.</p>
+    <div class="brand-grid">
+      <div class="brand-card"><img src="images/brand_gastreeo_team.jpg" alt="Gastreeo — team" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_stock.jpg" alt="Gastreeo — stock" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_experience.jpg" alt="Gastreeo — customer experience" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_organisation.jpg" alt="Gastreeo — organisation" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_decision.jpg" alt="Gastreeo — chef decision" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_security.jpg" alt="Gastreeo — security" class="zoomable"></div>
+    </div>
+    <div class="brand-extra" id="extra-gastreeo">
+      <div class="brand-card"><img src="images/brand_gastreeo_pricing.jpg" alt="Gastreeo — smart pricing" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_chef.jpg" alt="Gastreeo — chef" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_gastreeo_mountain.jpg" alt="Gastreeo — mountain" class="zoomable"></div>
+    </div>
+    <button class="brand-toggle" data-target="extra-gastreeo" aria-expanded="false">
+      <span class="lbl-more">View 3 more</span>
+      <span class="lbl-less">View less</span>
+      <span class="count">/ 9 total</span>
+      <span class="arrow">↓</span>
+    </button>
+  </div>
+
+  <!-- ===== IMMOHABITATS ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 02</span>
+        <h3>Immo<em>Habitats</em></h3>
+      </div>
+      <div class="meta">
+        <span>Real Estate Tech · France</span>
+        <span>Social campaign · 6 visuals</span>
+        <span>3D + photo</span>
+      </div>
+    </div>
+    <p class="brand-project-desc">Social campaign for ImmoHabitats — French real estate tech platform automating rental application processing. Mixed media approach: 3D renders, stock photography, and bold typography on a vibrant orange identity. Each visual translates a product feature into a relatable human moment.</p>
+    <div class="brand-grid">
+      <div class="brand-card"><img src="images/brand_immohabitats_dossiers.jpg" alt="ImmoHabitats — dossiers" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_immohabitats_security.jpg" alt="ImmoHabitats — security" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_immohabitats_locataire.jpg" alt="ImmoHabitats — quel locataire" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_immohabitats_dernier_minute.jpg" alt="ImmoHabitats — dernier minute" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_immohabitats_studio.jpg" alt="ImmoHabitats — studio" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_immohabitats_ai.jpg" alt="ImmoHabitats — AI demo" class="zoomable"></div>
+    </div>
+  </div>
+
+  <!-- ===== ECHOO ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 03</span>
+        <h3>Ec<em>hoo</em></h3>
+      </div>
+      <div class="meta">
+        <span>Mobility / Ad-tech</span>
+        <span>Illustrated campaign · 6 visuals</span>
+        <span>Recurring character</span>
+      </div>
+    </div>
+    <p class="brand-project-desc">Illustrated campaign for Echoo — recurring character system across 6+ scenarios. Mascot-led storytelling: same driver, different worlds (taxi, gaming, holidays, futuristic). Hand-drawn warmth meets brand consistency.</p>
+    <div class="brand-grid">
+      <div class="brand-card"><img src="images/brand_echoo_flying.jpg" alt="Echoo flying car" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_echoo_taxi.jpg" alt="Echoo taxi" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_echoo_publicite.jpg" alt="Echoo publicité" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_echoo_ps5.jpg" alt="Echoo PS5" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_echoo_newyear.jpg" alt="Echoo new year" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_echoo_valorise.jpg" alt="Echoo drivers" class="zoomable"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMERCIAL — PAGE 2 ============ -->
+<section class="section" style="padding-top:0">
+  <div class="section-label">06 — Commercial · Page 02 / 02</div>
+
+  <!-- ===== LOGO & BRAND DESIGN ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 04</span>
+        <h3>Logo &amp; <em>Brand Design</em></h3>
+      </div>
+      <div class="meta">
+        <span>Identity work</span>
+        <span>6 brands</span>
+        <span>Logo · System · Application</span>
+      </div>
+    </div>
+    <p class="brand-project-desc">A selection of identity work — from quick logo concepts to full brand systems. Each project starts with research and sketch construction, then resolves into a final mark. The flagship case below — 3ars Lfekhar / Safi Poterie Academy — extends the logo into a complete applied system: typography, color, packaging, signage, and vehicle livery.</p>
+
+    <!-- Featured: 3ars Lfekhar (Safi Poterie Academy) — full brand system -->
+    <div style="margin-top:8px;margin-bottom:24px;padding:24px;border:1px solid var(--border);border-radius:16px;background:var(--bg-elev)">
+      <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+        <span style="font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.05em">FEATURED CASE</span>
+        <h4 style="font-family:var(--display);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:-0.02em;line-height:1.1;color:var(--text)">3ars Lfekhar — <span class="serif" style="color:var(--accent)">Safi Poterie Academy</span></h4>
+      </div>
+      <p style="color:var(--text-mute);font-size:14px;line-height:1.65;max-width:64ch;margin-bottom:20px">Full visual identity for a pottery academy in Safi (Morocco). Custom mark inspired by traditional Amazigh tattoo geometry and zellige-style ornament. Brand system covers logo construction, typography, color (orange + cyan + black), and applications: packaging, signage, banner, branded vehicle, merchandise.</p>
+      <div class="brand-grid">
+        <div class="brand-card"><img src="images/brand_safi_logo_final.jpg" alt="3ars Lfekhar — final logo + business card" class="zoomable"></div>
+        <div class="brand-card"><img src="images/brand_safi_construction.jpg" alt="3ars Lfekhar — sketch and construction" class="zoomable"></div>
+        <div class="brand-card"><img src="images/brand_safi_typo.jpg" alt="3ars Lfekhar — typography" class="zoomable"></div>
+        <div class="brand-card"><img src="images/brand_safi_color_versions.jpg" alt="3ars Lfekhar — color versions" class="zoomable"></div>
+        <div class="brand-card"><img src="images/brand_safi_signage.jpg" alt="3ars Lfekhar — building signage" class="zoomable"></div>
+        <div class="brand-card"><img src="images/brand_safi_vehicle.jpg" alt="3ars Lfekhar — branded vehicle" class="zoomable"></div>
+      </div>
+      <div class="brand-extra" id="extra-safi">
+        <div class="brand-card"><img src="images/brand_safi_packaging.jpg" alt="3ars Lfekhar — packaging" class="zoomable"></div>
+      </div>
+      <button class="brand-toggle" data-target="extra-safi" aria-expanded="false">
+        <span class="lbl-more">View packaging mockup</span>
+        <span class="lbl-less">View less</span>
+        <span class="count">/ 7 visuals total</span>
+        <span class="arrow">↓</span>
+      </button>
+    </div>
+
+    <!-- Other logo concepts grid -->
+    <div style="margin-top:8px;margin-bottom:16px;font-family:var(--mono);font-size:11px;color:var(--text-dim);letter-spacing:0.05em;text-transform:uppercase">Other logo work</div>
+    <div class="brand-grid">
+      <div class="brand-card logos"><img src="images/brand_logo_lora_tall.png" alt="Lora Tall — film &amp; photo studio logo concepts" class="zoomable"></div>
+      <div class="brand-card logos"><img src="images/brand_logo_kherbladi.jpg" alt="Kherbladi — natural products logo" class="zoomable"></div>
+      <div class="brand-card logos"><img src="images/brand_logo_fiction_maker.jpg" alt="Fiction Maker — جمعية صناع الخيال" class="zoomable"></div>
+      <div class="brand-card logos"><img src="images/brand_logo_advertaxi.jpg" alt="AdverTaxi — taxi advertising service" class="zoomable"></div>
+      <div class="brand-card logos"><img src="images/brand_visioask_system.jpg" alt="Visioask — logo &amp; brand identity (typography, color palette)" class="zoomable"></div>
+    </div>
+  </div>
+
+  <!-- ===== LIADTECH ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 05</span>
+        <h3>Liad<em>tech</em></h3>
+      </div>
+      <div class="meta">
+        <span>B2B Tech</span>
+        <span>Social campaign · 11 visuals</span>
+        <span>Long-running</span>
+      </div>
+    </div>
+    <p class="brand-project-desc">Ongoing social ad campaign for Liadtech — B2B tech agency. Signature purple identity (light + dark variants) anchored by a recurring 3D mascot and bold typographic hooks. Each visual translates a service angle (speed, simplicity, intelligence, data) into a single feed-ready statement. Built as a repeatable system across product, holiday, and thought-leadership posts.</p>
+    <div class="brand-grid">
+      <div class="brand-card"><img src="images/brand_liadtech_seconde.jpg" alt="Liadtech — première seconde" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_idee.jpg" alt="Liadtech — vous avez une idée" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_reflechir.jpg" alt="Liadtech — laissez la technologie réfléchir" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_intelligentes.jpg" alt="Liadtech — solutions intelligentes" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_vitesse.jpg" alt="Liadtech — vitesse élégance" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_data.jpg" alt="Liadtech — data à haute voix" class="zoomable"></div>
+    </div>
+    <div class="brand-extra" id="extra-liadtech">
+      <div class="brand-card"><img src="images/brand_liadtech_simplicite.jpg" alt="Liadtech — simplicité demande du génie" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_valentin.jpg" alt="Liadtech — Saint-Valentin" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_2026.jpg" alt="Liadtech — année 2026" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_design.jpg" alt="Liadtech — design" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_liadtech_femmes.jpg" alt="Liadtech — journée des femmes" class="zoomable"></div>
+    </div>
+    <button class="brand-toggle" data-target="extra-liadtech" aria-expanded="false">
+      <span class="lbl-more">View 5 more</span>
+      <span class="lbl-less">View less</span>
+      <span class="count">/ 11 total</span>
+      <span class="arrow">↓</span>
+    </button>
+  </div>
+
+  <!-- ===== LUNARIS STUDIO ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 06</span>
+        <h3>Lunaris <em>Studio</em></h3>
+      </div>
+      <div class="meta"><span>Animation studio</span><span>Character + key visuals · 4</span></div>
+    </div>
+    <p class="brand-project-desc">Brand work for Lunaris Studio — original character design extended into a full visual identity for the studio's launch. Anime-inflected illustration style anchors a recurring heroine across promotional key visuals: motion design pitch, emotional hook ("each light begins in the shadow"), and studio launch promo.</p>
+    <div class="brand-grid">
+      <div class="brand-card"><img src="images/brand_lunaris_lumiere.jpg" alt="Lunaris Studio — chaque lumière commence dans l'ombre" class="zoomable"></div>
+      <div class="brand-card"><img src="images/brand_lunaris_idees.jpg" alt="Lunaris Studio — idées en images" class="zoomable"></div>
+      <div class="brand-card"><img src="images/character_lunaris_main.jpg" alt="Lunaris Studio — character" class="zoomable"></div>
+      <div class="brand-card"><img src="images/character_lunaris_tv.jpg" alt="Lunaris Studio — promo" class="zoomable"></div>
+    </div>
+  </div>
+
+  <!-- ===== MARKET SHARE COMIC ===== -->
+  <div class="brand-project fade-up">
+    <div class="brand-project-header">
+      <div class="left">
+        <span class="num">CLIENT / 07</span>
+        <h3>Market <em>Share</em></h3>
+      </div>
+      <div class="meta"><span>Branded comic</span><span>Storytelling carousel</span></div>
+    </div>
+    <p class="brand-project-desc">Branded comic carousel for Market Share — multi-panel narratives explaining brand storytelling fundamentals through dialogue between two characters. Combines storyboard sequencing with character design and editorial copy. Ends with a hero reveal: Capitain Share to the rescue.</p>
+    <div class="brand-grid featured">
+      <div class="brand-card comic"><img src="images/comic_market_share_final.jpg" alt="Market Share — 4-panel colored sequence" class="zoomable"></div>
+      <div class="brand-card comic"><img src="images/comic_market_share.jpg" alt="Market Share — 4-panel sequence (variant)" class="zoomable"></div>
+      <div class="brand-card comic"><img src="images/comic_market_share_sketch.jpg" alt="Market Share — hero pose sketch" class="zoomable"></div>
+      <div class="brand-card comic"><img src="images/comic_panel_superhero.jpg" alt="Market Share — superhero close-up" class="zoomable"></div>
+      <div class="brand-card comic"><img src="images/comic_seq_01_what_makes.jpg" alt="Market Share — what makes a brand" class="zoomable"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-label">07 — Studies</div>
+  <h2 class="section-heading fade-up">The daily<br><span class="accent">practice</span>.</h2>
+  <p class="section-sub fade-up">Pen, ink, paper. Daily ink studies — sea life, gesture work, texture libraries. The fundamentals that don't sell, but that show up in every deliverable.</p>
+
+  <div class="studies fade-up">
+    <figure class="study"><img src="images/study_fish.jpg" alt="Fish studies" class="zoomable"><figcaption class="study-meta"><span class="name">Form &amp; volume</span><span class="num">/ 01</span></figcaption></figure>
+    <figure class="study"><img src="images/study_sharks.jpg" alt="Shark studies" class="zoomable"><figcaption class="study-meta"><span class="name">Gesture</span><span class="num">/ 02</span></figcaption></figure>
+    <figure class="study"><img src="images/study_turtles.jpg" alt="Turtle studies" class="zoomable"><figcaption class="study-meta"><span class="name">Construction</span><span class="num">/ 03</span></figcaption></figure>
+    <figure class="study"><img src="images/study_octopus.jpg" alt="Octopus studies" class="zoomable"><figcaption class="study-meta"><span class="name">Octopus</span><span class="num">/ 04</span></figcaption></figure>
+    <figure class="study"><img src="images/study_textures.jpg" alt="Texture library" class="zoomable"><figcaption class="study-meta"><span class="name">Textures</span><span class="num">/ 05</span></figcaption></figure>
+    <figure class="study"><img src="images/handdrawn_warrior.jpg" alt="Warrior" class="zoomable"><figcaption class="study-meta"><span class="name">Warrior</span><span class="num">/ 06</span></figcaption></figure>
+    <figure class="study"><img src="images/handdrawn_meditation.jpg" alt="Meditation" class="zoomable"><figcaption class="study-meta"><span class="name">Meditation</span><span class="num">/ 07</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-label">08 — Teaching</div>
+  <h2 class="section-heading fade-up">Passing<br>it <span class="accent">on</span>.</h2>
+  <p class="section-sub fade-up">Since 2023, I've been teaching digital drawing and graphic design to children and teens. Workshops with ACT4Community × UM6P × Wekky Solution.</p>
+
+  <div class="atelier fade-up">
+    <div class="atelier-tile atelier-large"><img src="images/atelier_03_class.jpg" alt="Workshop full class"></div>
+    <div class="atelier-tile"><img src="images/atelier_01_group.jpg" alt="Workshop group session"></div>
+    <div class="atelier-tile"><img src="images/atelier_02_solo.jpg" alt="Student at work"></div>
+    <div class="atelier-tile"><img src="images/atelier_04_portrait.jpg" alt="Portrait session"></div>
+    <div class="atelier-tile"><img src="images/profile_close.jpg" alt="At work"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">09 — Get in touch</div>
+  <h2 class="contact-headline fade-up">Looking for<br>an <em>artist</em>?</h2>
+  <p class="contact-sub fade-up">Available for collaborations in illustration, character design, storyboard, and visual identity. Reply within 24 hours.</p>
+
+  <div class="contact-actions fade-up">
+    <a href="mailto:boufara.abdeljalile1991@gmail.com?subject=Collaboration%20%E2%80%94%20from%20portfolio" class="action-card primary">
+      <div>
+        <div class="label">Primary channel</div>
+        <div class="value">boufara.abdeljalile1991<br>@gmail.com</div>
+      </div>
+      <div class="arrow">Send an email →</div>
+    </a>
+    <a href="https://wa.me/212689607415?text=Hello%20Abdeljalil,%20I%20saw%20your%20portfolio" class="action-card" target="_blank" rel="noopener">
+      <div>
+        <div class="label">Quick reply</div>
+        <div class="value">+212 689 607 415<br>WhatsApp</div>
+      </div>
+      <div class="arrow">Send a message →</div>
+    </a>
+    <a href="https://www.instagram.com/penjalile/" class="action-card" target="_blank" rel="noopener">
+      <div>
+        <div class="label">See more work</div>
+        <div class="value">@penjalile<br>Instagram</div>
+      </div>
+      <div class="arrow">Follow the work →</div>
+    </a>
+  </div>
+
+  <div class="contact-info fade-up">
+    <div class="info-block">
+      <div class="lbl">Based in</div>
+      <div class="val">Casablanca / Safi · Morocco<br>Available remote &amp; on-site</div>
+    </div>
+    <div class="info-block">
+      <div class="lbl">Languages</div>
+      <div class="val">English — working<br>French — C1<br>Arabic — native</div>
+    </div>
+    <div class="info-block">
+      <div class="lbl">Tools</div>
+      <div class="val">Adobe Photoshop · Illustrator<br>InDesign · Wacom · iPad</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 Abdeljalil Boufara</span>
+  <span>Designer / Illustrator / Storyboard</span>
+  <span>Made by hand · Morocco</span>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery">
+  <div class="lightbox-hint">
+    <kbd>←</kbd><kbd>→</kbd> navigate · <kbd>Esc</kbd> close
+  </div>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">Close ✕</button>
+  <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+  <div class="lightbox-stage">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+  <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+  <div class="lightbox-counter" id="lightboxCounter"><span class="current">1</span> / <span class="total">1</span></div>
+</div>
+
+<script>
+const burger = document.getElementById('navBurger');
+const menu = document.getElementById('navMenu');
+burger.addEventListener('click', () => {
+  burger.classList.toggle('open');
+  menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', menu.classList.contains('open'));
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  burger.classList.remove('open');
+  menu.classList.remove('open');
+}));
+
+const fadeObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      fadeObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.fade-up').forEach(el => fadeObs.observe(el));
+
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightboxImg');
+const lbClose = document.getElementById('lightboxClose');
+const lbPrev = document.getElementById('lightboxPrev');
+const lbNext = document.getElementById('lightboxNext');
+const lbCaption = document.getElementById('lightboxCaption');
+const lbCounter = document.getElementById('lightboxCounter');
+const lbCounterCurrent = lbCounter.querySelector('.current');
+const lbCounterTotal = lbCounter.querySelector('.total');
+
+let currentGallery = [];
+let currentIndex = 0;
+let isAnimating = false;
+
+/* Find the gallery (sibling images) for a clicked image.
+   We walk up to the nearest meaningful container, then collect all .zoomable inside. */
+function getGalleryFor(img) {
+  // Containers that group related visuals together
+  const containerSelectors = [
+    '.brand-project',     // each client block — collects main grid + extra
+    '.gallery',           // illustration section
+    '.studies',           // studies section
+    '.atelier',           // teaching section
+    '.character-pair',    // characters section
+    '.sketch-final-grid', // process section
+    '.pair-block',        // storyboard pair
+    '.storyboard-secondary'
+  ];
+  let container = null;
+  for (const sel of containerSelectors) {
+    container = img.closest(sel);
+    if (container) break;
+  }
+  if (!container) container = img.closest('section') || document.body;
+  return Array.from(container.querySelectorAll('.zoomable'));
+}
+
+function showImage(idx, direction) {
+  if (idx < 0 || idx >= currentGallery.length || isAnimating) return;
+  isAnimating = true;
+  const newImg = currentGallery[idx];
+  // slide-out animation
+  lbImg.classList.add(direction === 'next' ? 'slide-out-left' : 'slide-out-right');
+  setTimeout(() => {
+    lbImg.src = newImg.src;
+    lbImg.alt = newImg.alt;
+    lbCaption.textContent = newImg.alt || '';
+    lbCounterCurrent.textContent = idx + 1;
+    lbCounterTotal.textContent = currentGallery.length;
+    currentIndex = idx;
+    updateArrows();
+    // slide-in
+    lbImg.classList.remove('slide-out-left', 'slide-out-right');
+    isAnimating = false;
+  }, 180);
+}
+
+function updateArrows() {
+  const single = currentGallery.length <= 1;
+  lbPrev.style.display = single ? 'none' : '';
+  lbNext.style.display = single ? 'none' : '';
+  lbCounter.style.display = single ? 'none' : '';
+  lbPrev.disabled = currentIndex === 0;
+  lbNext.disabled = currentIndex === currentGallery.length - 1;
+}
+
+function openLightbox(img) {
+  currentGallery = getGalleryFor(img);
+  currentIndex = currentGallery.indexOf(img);
+  if (currentIndex < 0) currentIndex = 0;
+  lbImg.classList.remove('slide-out-left', 'slide-out-right');
+  lbImg.src = img.src;
+  lbImg.alt = img.alt;
+  lbCaption.textContent = img.alt || '';
+  lbCounterCurrent.textContent = currentIndex + 1;
+  lbCounterTotal.textContent = currentGallery.length;
+  updateArrows();
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLB() {
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+  currentGallery = [];
+}
+
+function bindZoom(img) {
+  if (img.dataset.zoomBound) return;
+  img.dataset.zoomBound = 'true';
+  img.addEventListener('click', (e) => {
+    e.stopPropagation();
+    openLightbox(img);
+  });
+}
+
+document.querySelectorAll('.zoomable').forEach(bindZoom);
+
+// Click on backdrop (not on stage children) closes
+lb.addEventListener('click', (e) => {
+  if (e.target === lb || e.target.classList.contains('lightbox-stage')) closeLB();
+});
+lbClose.addEventListener('click', (e) => { e.stopPropagation(); closeLB(); });
+lbPrev.addEventListener('click', (e) => { e.stopPropagation(); if (currentIndex > 0) showImage(currentIndex - 1, 'prev'); });
+lbNext.addEventListener('click', (e) => { e.stopPropagation(); if (currentIndex < currentGallery.length - 1) showImage(currentIndex + 1, 'next'); });
+
+document.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLB();
+  else if (e.key === 'ArrowLeft' && currentIndex > 0) showImage(currentIndex - 1, 'prev');
+  else if (e.key === 'ArrowRight' && currentIndex < currentGallery.length - 1) showImage(currentIndex + 1, 'next');
+});
+
+// Touch swipe support on mobile
+let touchStartX = 0;
+let touchEndX = 0;
+lb.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+lb.addEventListener('touchend', (e) => {
+  touchEndX = e.changedTouches[0].screenX;
+  const dx = touchEndX - touchStartX;
+  if (Math.abs(dx) < 50) return;
+  if (dx < 0 && currentIndex < currentGallery.length - 1) showImage(currentIndex + 1, 'next');
+  else if (dx > 0 && currentIndex > 0) showImage(currentIndex - 1, 'prev');
+}, { passive: true });
+
+// View More / View Less toggles — re-bind zoom on newly visible images
+document.querySelectorAll('.brand-toggle').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const targetId = btn.getAttribute('data-target');
+    const extra = document.getElementById(targetId);
+    if (!extra) return;
+    const isOpen = extra.classList.toggle('open');
+    btn.classList.toggle('open', isOpen);
+    btn.setAttribute('aria-expanded', isOpen);
+    if (isOpen) {
+      extra.querySelectorAll('.zoomable').forEach(bindZoom);
+    }
+  });
+});
+</script>
+</body>
+</html>
